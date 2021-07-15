@@ -27,18 +27,27 @@ As an unregistered and unauthorized user, I would like an easy to find and clear
 When I'm on either the /signup, /login pages, or splash page:
 * I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
 
-### Log Out
+## Log Out
 As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 
 While on any page of the site:
 * I can log out of my account and be redirected to the home page so that I can easily log out to keep my information secure.
 
-Projects
-Create Projects
-As a logged in user, I want to be able to create Projects so that other users can back the Project.
+# Projects
 
-Viewing Projects
-As a logged in user or guest, I want to be able to view projects so I can back them. Upon clicking the project, I will be redirected to create an account or log in.
+## Create Projects
+As a logged in user, I want to be able to post new projects.
+
+When I'm on the `/new-projects` page:
+* I can create and submit projects so that users can back my projects.
+
+## Viewing Projects
+As a logged in user or logged out user, I want to be able to view projects
+
+When I'm on the home page:
+
+
+so I can back them. Upon clicking the project, I will be redirected to create an account or log in.
 
 Update Projects
 As a logged in user, I want to be able to update the Project's details so I can convey the latest information/maintain the project's current details.
