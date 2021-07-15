@@ -39,22 +39,30 @@ While on any page of the site:
 As a logged in user, I want to be able to post new projects.
 
 When I'm on the `/new-projects` page:
-* I can create and submit projects so that users can back my projects.
+* I can start and submit projects so that users can back my projects.
+* I can set a goal and a deadline, in addition to writing a description, so that users can learn more about my project.
 
 ## Viewing Projects
-As a logged in user or logged out user, I want to be able to view projects
+As a logged in or logged out user, I want to be able to view projects.
 
 When I'm on the home page:
+* I can view projects organized in several categories (featured, recommended, "taking off", "home stretch") so that I can learn about currently live projects.
 
+As a logged in or logged out user, I want to be able to view specific projects.
+When I'm on the `/projects/:id` page:
+* I can view the details of a specific project so that I can learn about the product and its goals and deadline.
 
-so I can back them. Upon clicking the project, I will be redirected to create an account or log in.
+** Update Projects
+As a creator of a project, I want to be able to update the project's details.
 
-Update Projects
-As a logged in user, I want to be able to update the Project's details so I can convey the latest information/maintain the project's current details.
+When I'm on the `projects/:id` page (_?? OR IN THE USER'S PROFILE PAGE ??_):
+* I can edit the details of my project so that I can maintain the project's current information.
 
-Delete Projects 
-As a logged in user, I want to be able to delete project that I have created.
+## Delete Projects 
+As a logged in user, I want to be able to delete (_?? CANCEL ??_) a project that I have created.
 
+When I'm on the `projects/:id` page (_?? OR IN THE USER'S PROFILE PAGE ??_):
+* I can delete a project that I have started so that users can no longer back my project and be refunded if they provided financial support.
 
 FauxTweets
 Create FauxTweets
