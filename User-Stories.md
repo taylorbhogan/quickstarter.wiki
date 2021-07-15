@@ -33,6 +33,8 @@ As a logged in user, I want to log out via an easy to find log out button on the
 While on any page of the site:
 * I can log out of my account and be redirected to the home page so that I can easily log out to keep my information secure.
 
+---
+
 # Projects
 
 ## Create Projects
@@ -70,6 +72,8 @@ As a logged in user, I want to be able to delete (_?? CANCEL ??_) a project that
 When I'm on the `projects/:id` page (_?? OR IN THE USER'S PROFILE PAGE ??_):
 * I can delete a project that I have started so that users can no longer back my project and be refunded if they provided financial support.
 
+---
+
 # Backing Projects
 As a logged in user, I can back projects.
 
@@ -81,6 +85,8 @@ As a logged in user, I can view projects I have backed.
 When I'm on my profile page:
 * I can view all of the projects I have backed so that I can keep track of all my backings and supported projects.
 
+---
+
 # Search
 
 As a logged in user or logged out user, I can search for projects.
@@ -88,6 +94,8 @@ As a logged in user or logged out user, I can search for projects.
 When I'm on any page:
 * I can type keywords in the navigation header's search bar to find live projects by their names and descriptions.
 * I can click on a result item from a search so that I can easily access the project's page.
+
+---
 
 # Categories/Discover
 
