@@ -71,10 +71,15 @@ When I'm on the `projects/:id` page (_?? OR IN THE USER'S PROFILE PAGE ??_):
 * I can delete a project that I have started so that users can no longer back my project and be refunded if they provided financial support.
 
 # Backing Projects
+As a logged in user, I can back projects.
 
+When I'm on the `projects/:id` page:
+* I can click a button to back a project so that I can support projects I believe in.
 
+As a logged in user, I can view projects I have backed.
 
-
+When I'm on my profile page:
+* I can view all of the projects I have backed so that I can keep track of all my backings and supported projects.
 
 FauxTweets
 Create FauxTweets
