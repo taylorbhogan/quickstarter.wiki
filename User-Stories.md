@@ -30,6 +30,20 @@ While on any page of the site:
 I can log out of my account and be redirected to the home page.
 So that I can easily log out to keep my information secure.
 
+Projects
+Create Projects
+As a logged in user, I want to be able to create Projects so that other users can back the Project.
+
+Viewing Projects
+As a logged in user or guest, I want to be able to view projects so I can back them. Upon clicking the project, I will be redirected to create an account or log in.
+
+Update Projects
+As a logged in user, I want to be able to update the Project's details so I can convey the latest information/maintain the project's current details.
+
+Delete Projects 
+As a logged in user, I want to be able to delete project that I have created.
+
+
 FauxTweets
 Create FauxTweets
 As a logged in user, I want to be able to post new FauxTweets.
