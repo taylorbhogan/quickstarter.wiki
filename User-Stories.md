@@ -53,7 +53,12 @@ As a logged in or logged out user, I want to be able to view specific projects.
 When I'm on the `/projects/:id` page:
 * I can view the details of a specific project so that I can learn about the product and its goals and deadline.
 
-** Update Projects
+As a creator of a project, I can view my projects.
+
+When I'm on my user page:
+* I can view all of my projects, so that I can keep track of both live and expired projects.
+
+## Update Projects
 As a creator of a project, I want to be able to update the project's details.
 
 When I'm on the `projects/:id` page (_?? OR IN THE USER'S PROFILE PAGE ??_):
@@ -64,6 +69,12 @@ As a logged in user, I want to be able to delete (_?? CANCEL ??_) a project that
 
 When I'm on the `projects/:id` page (_?? OR IN THE USER'S PROFILE PAGE ??_):
 * I can delete a project that I have started so that users can no longer back my project and be refunded if they provided financial support.
+
+# Backing Projects
+
+
+
+
 
 FauxTweets
 Create FauxTweets
