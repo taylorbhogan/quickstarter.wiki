@@ -49,6 +49,7 @@ When I'm on the home page:
 * I can view projects organized in several categories (featured, recommended, "taking off", "home stretch") so that I can learn about currently live projects.
 
 As a logged in or logged out user, I want to be able to view specific projects.
+
 When I'm on the `/projects/:id` page:
 * I can view the details of a specific project so that I can learn about the product and its goals and deadline.
 
