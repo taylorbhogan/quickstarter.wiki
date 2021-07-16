@@ -33,26 +33,26 @@ As a logged in user, I want to log out via a log out button on the navigation ba
 ## Create Projects
 As a logged in user, I want to post a new project, so others can view my innovation and back me up.
 * enter project details: 
-  * set goal/deadline,
-  * detailed description
-  * set rewards 
-* upon successful submission: publish project and redirect project page
+  * goal
+  * name
+  * blurb
+  * story
+  * mediaShowCaseUrl
+  * campaign duration
+  * Category and subCategory ID
+* upon successful submission: publish project and redirect project/:id/edit page
 * upon unsuccessful submission: see errors and valid entries 
  on a repopulated form.  
-*
 
-* I can set a goal and a deadline, in addition to writing a description, so that users can learn more about my project.
 
 ## Viewing Projects
-As a logged in or logged out user, I want to be able to view projects.
+As any user, I want to view projects, so I can learn about potential projects of interest.
+* view a selection of projects on the homepage
+* click project(s) to take me to the project's page 
 
-When I'm on the home page:
-* I can view projects organized in several categories (featured, recommended, "taking off", "home stretch") so that I can learn about currently live projects.
 
-As a logged in or logged out user, I want to be able to view specific projects.
-
-When I'm on the `/projects/:id` page:
-* I can view the details of a specific project so that I can learn about the product and its goals and deadline.
+* ## Viewing a single project:
+* As any user, I want to view the selected project's details, so I can determine its worthiness of backing.
 
 As a creator of a project, I can view my projects.
 
@@ -71,6 +71,8 @@ As a logged in user, I want to be able to delete (_?? CANCEL ??_) a project that
 When I'm on the `projects/:id` page (_?? OR IN THE USER'S PROFILE PAGE ??_):
 * I can delete a project that I have started so that users can no longer back my project and be refunded if they provided financial support.
 
+##Rewards 
+As a logged in user and owner of a project, I want to create rewards to incentivize the backing of my project.
 ---
 
 # Backing Projects
