@@ -39,7 +39,7 @@ As a logged in user, I want to post a new project, so others can view my innovat
   * story
   * mediaShowCaseUrl
   * campaign duration
-  * Category and subCategory ID
+  * Category and/or subCategory ID
 * upon successful submission: publish project and redirect project/:id/edit page
 * upon unsuccessful submission: see errors and valid entries 
  on a repopulated form.  
@@ -54,32 +54,34 @@ As any user, I want to view a collection of projects, so I can learn about poten
 
 ### Individual:
 As any user, I want to view a selected project's details, so I can determine its worthiness of backing.
+* Details include:
+  * project goal
+  * project name
+  * blurb
+  * story
+  * primary media 
+  * campaign duration
+  * Category or subCategory: if subCategory exist
 
+### My Projects:
+As a logged-in user I want to view projects I have created, so I can keep track of my projects.
+* view a selection of my projects on my profile page
+* click project(s) to take me to my project's page 
 
-As a creator of a project, I can view my projects.
-
-When I'm on my user page:
-* I can view all of my projects, so that I can keep track of both live and expired projects.
 
 ## Update Projects
-As a creator of a project, I want to be able to update the project's details.
+As a logged in user, I want to update the project's details, so I can maintain consistency with my project(s) development.
+* view edit button on project's page if it belongs to me
+* clicked to be redirected to project update form 
+* click cancel button on project page to deactivate a project.
 
-When I'm on the `projects/:id` page (_?? OR IN THE USER'S PROFILE PAGE ??_):
-* I can edit the details of my project so that I can maintain the project's current information.
-
-## Delete Projects 
-As a logged in user, I want to be able to delete (_?? CANCEL ??_) a project that I have created.
-
-When I'm on the `projects/:id` page (_?? OR IN THE USER'S PROFILE PAGE ??_):
-* I can delete a project that I have started so that users can no longer back my project and be refunded if they provided financial support.
-
-##Rewards 
-As a logged in user and owner of a project, I want to create rewards to incentivize the backing of my project.
 ---
 
 # Backing Projects
-As a logged in user, I can back projects.
+As a logged in user, I want to back project(s), so I can support the project's development
 
+###Rewards 
+As a logged in user and owner of a project, I want to create rewards to incentivize the backing of my project.
 When I'm on the `projects/:id` page:
 * I can click a button to back a project so that I can support projects I believe in.
 
