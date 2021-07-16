@@ -46,13 +46,13 @@ As a logged in user, I want to post a new project, so others can view my innovat
 
 
 ## Viewing Projects
-As any user, I want to view projects, so I can learn about potential projects of interest.
+As any user, I want to view all projects, so I can learn about potential projects of interest.
 * view a selection of projects on the homepage
 * click project(s) to take me to the project's page 
 
 
-* ## Viewing a single project:
-* As any user, I want to view the selected project's details, so I can determine its worthiness of backing.
+As any user, I want to view a selected project's details, so I can determine its worthiness of backing.
+
 
 As a creator of a project, I can view my projects.
 
