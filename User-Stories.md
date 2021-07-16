@@ -33,9 +33,9 @@ As a logged in user, I want to log out via a log out button on the navigation ba
 ## Create Projects
 As a logged in user, I want to post a new project, so others can view my innovation and back me up.
 * enter project details: 
- * set goal/deadline,
- * detailed description
- * set rewards 
+  * set goal/deadline,
+  * detailed description
+  * set rewards 
 * upon successful submission: publish project and redirect project page
 * upon unsuccessful submission: see errors and valid entries 
  on a repopulated form.  
