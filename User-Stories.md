@@ -73,21 +73,46 @@ As a logged-in user I want to view projects I have created, so I can keep track 
 As a logged in user, I want to update the project's details, so I can maintain consistency with my project(s) development.
 * view edit button on project's page if it belongs to me
 * clicked to be redirected to project update form 
-* click cancel button on project page to deactivate a project.
+* click cancel button on project page to deactivate a project
+
 
 ---
 
-# Backing Projects
-As a logged in user, I want to back project(s), so I can support the project's development
-* I can choose my specified backing value
+As a logged in user, I want to cancel my backing of a project, so I can retract my support.
+* view a cancel button on a project's reward card 
+* click the cancel button to retract my support 
 
 
-###Rewards 
-As a logged in user and owner of a project, I want to create rewards to incentivize the backing of my project.
+### Rewards for Backing 
+As a logged in user, I want to create rewards to incentivize the backing of my project.
 When I'm on the `projects/:id` page:
 * I can click a button to back a project so that I can support projects I believe in.
 
-As a logged in user, I can view projects I have backed.
+As the creator of a project, I want to create project rewards, so users can choose a reward when they back my project.
+* Reward details include: 
+ * estimated delivery date
+ * country to ship to selection
+ * value of specific reward(s)
+ * Quantity/If Limited
+ * blurb
+ * name
+* upon successful submission: publish reward card and redirect project/:id/edit page
+* upon unsuccessful submission: see errors and valid entries 
+ on a repopulated form.  
+
+As a creator of a project, I want to manage project rewards, so I can accurately represent available incentives 
+* view an edit and delete button on the reward card if reward has no associated backers 
+* click the cancel button to disable the reward button
+* Reward details include: 
+ * estimated delivery date
+ * country to ship to selection
+ * value of specific reward(s)
+ * Quantity/If Limited
+ * blurb
+ * name
+* upon successful submission: publish reward card and redirect project/:id/edit page
+* upon unsuccessful submission: see errors and valid entries 
+ on a repopulated form. 
 
 When I'm on my profile page:
 * I can view all of the projects I have backed so that I can keep track of all my backings and supported projects.
