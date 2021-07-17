@@ -127,9 +127,6 @@ As a user, I want to search for projects so I can find projects that fit my sear
 ---
 
 # Categories/Discover
-
-As a logged in user or logged out user, I can narrow down projects by category.
-
-When I'm on any page:
-* I can click the "Discover" link in the navigation header so that I can view projects based on sections or categories.
-* I can click one of the featured sections in the navigation header so that I can view projects related to a specific section.
+As a user, I want view and select from a list of project categories so I can find projects that match my interests.
+* click the "Discover" link in the navigation header so that I can view projects based on sections or categories.
+* click one of the featured sections in the navigation header so that I can view projects related to a specific section.
