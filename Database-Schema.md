@@ -46,25 +46,18 @@
 
 * `projectId` references `projects` table
 
-## `tags`
+## `countries`
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| userId | integer | not null |
-| name | string | not null |
-| createdAt | datetime | not null |
-| updatedAt | datetime | not null |
+| name | varchar | not null |
 
-* `userId` references `users` table
-
-## `usedTags`
+## `countriesToProjectsAndOrRewards`
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| tagId | integer | not null |
-| noteId | integer | not null |
-| createdAt | datetime | not null |
-| updatedAt | datetime | not null |
+| countryId (??????) | integer | not null |
+| rewardId | integer | not null |
 
-* `tagId` references `tags` table
-* `noteId` references `notes` table
+* `countryId` references `countries` table
+* `rewardId` references `rewards` table
