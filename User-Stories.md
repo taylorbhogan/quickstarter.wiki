@@ -79,6 +79,8 @@ As a logged in user, I want to update the project's details, so I can maintain c
 
 # Backing Projects
 As a logged in user, I want to back project(s), so I can support the project's development
+* I can choose my specified backing value
+
 
 ###Rewards 
 As a logged in user and owner of a project, I want to create rewards to incentivize the backing of my project.
