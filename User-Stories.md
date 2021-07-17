@@ -101,9 +101,11 @@ As the creator of a project, I want to create project rewards, so users can choo
  on a repopulated form.  
 
 As a creator of a project, I want to manage project rewards, so I can accurately represent available incentives 
-* view an edit and delete button on the reward card if reward has no associated backers 
+* if reward has no associated backers: view an edit and delete button on the reward card 
+* if reward does have associated backers: view a cancel button 
 * click the cancel button to disable the reward button
-* Reward details include: 
+* click the delete button to delete the reward entirely
+* editable reward details include: 
  * estimated delivery date
  * country to ship to selection
  * value of specific reward(s)
@@ -111,21 +113,16 @@ As a creator of a project, I want to manage project rewards, so I can accurately
  * blurb
  * name
 * upon successful submission: publish reward card and redirect project/:id/edit page
-* upon unsuccessful submission: see errors and valid entries 
- on a repopulated form. 
-
-When I'm on my profile page:
-* I can view all of the projects I have backed so that I can keep track of all my backings and supported projects.
+* upon unsuccessful submission: see errors and valid entries on a repopulated form. 
 
 ---
 
 # Search
 
-As a logged in user or logged out user, I can search for projects.
-
-When I'm on any page:
-* I can type keywords in the navigation header's search bar to find live projects by their names and descriptions.
-* I can click on a result item from a search so that I can easily access the project's page.
+As a user, I want to search for projects so I can find projects that fit my search criteria.
+* view a search bar at the top of the page that allows me to enter my search criteria
+* submit my search to view a page that displays projects that fit my search criteria
+* click an individual search result to view the project's page 
 
 ---
 
