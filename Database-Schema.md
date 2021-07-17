@@ -56,7 +56,7 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| countryId (??????) | integer | not null |
+| countryId (?? diagram says tagId ??) | integer | not null |
 | rewardId | integer | not null |
 
 * `countryId` references `countries` table
