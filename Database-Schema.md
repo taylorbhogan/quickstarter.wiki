@@ -61,3 +61,16 @@
 
 * `countryId` references `countries` table
 * `rewardId` references `rewards` table
+
+## `backings`
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| amount | integer | not null |
+| userId | integer | not null |
+| rewardId (?? diagram says rewardsId >>) | integer | not null |
+| projectId | integer | not null |
+
+* `userId` references `users` table
+* `rewardId` references `rewards` table
+* `projectId` references `projects` table
