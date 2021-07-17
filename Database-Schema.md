@@ -74,3 +74,38 @@
 * `userId` references `users` table
 * `rewardId` references `rewards` table
 * `projectId` references `projects` table
+
+## `users`
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| username | varchar | not null |
+| email | varchar | not null |
+| hashedPassword | varchar (?? binary ??) | not null |
+| firstName | varchar | not null |
+| lastName | varchar | not null |
+| biography | varchar | not null |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
+
+## `paymentOptions`
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| userId | integer | not null |
+| ccNumber | integer | not null |
+| ccv | integer | not null |
+| expiration | date | not null |
+| name | varchar | not null |
+| zipcode | integer | not null |
+
+* `userId` references `users` table
+
+## `websites`
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| name | varchar | not null |
+| userId | integer | not null |
+
+* `userId` references `users` table
