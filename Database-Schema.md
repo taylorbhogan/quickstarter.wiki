@@ -10,6 +10,7 @@
 | project_image_url | string(2048) | |
 | project_video_url | string(2048) | |
 | campaign_duration | integer | |
+| is_live | boolean | not null |
 | category_id | integer | not null |
 | sub_category_id | integer | |
 | country_id | integer | not null |
