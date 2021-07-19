@@ -53,6 +53,15 @@
 * `countryId` references `countries` table
 * `rewardId` references `rewards` table
 
+## `websites`
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| url | string(2048) | |
+| user_id | integer | not null |
+
+* `user_id` references `users` table
+
 ## `rewards`
 | column name | data type | details |
 | --- | --- | --- |
@@ -110,11 +119,3 @@
 
 * `userId` references `users` table
 
-## `websites`
-| column name | data type | details |
-| --- | --- | --- |
-| id | integer | not null, primary key |
-| name | varchar | not null |
-| userId | integer | not null |
-
-* `userId` references `users` table
