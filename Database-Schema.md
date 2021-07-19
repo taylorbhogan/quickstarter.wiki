@@ -2,15 +2,16 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| title | varchar(255) | |
-| subtitle | varchar(255) | |
-| story | varchar | not null |
-| goal | integer | not null |
-| toGoal | integer | not null |
-| mediaShowcaseUrl | varchar | not null |
-| campaignDuration | integer | not null |
-| categoryId | integer | not null |
-| subCategoryId | integer | not null |
+| title | string(60) | |
+| sub_title | string(135) | not null |
+| story | text | |
+| funding_goal | integer | |
+| current_funding | integer | |
+| project_image_url | string(2048) | |
+| project_video_url | string(2048) | |
+| campaign_duration | integer | |
+| category_id | integer | not null |
+| sub_category_id | integer | |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
