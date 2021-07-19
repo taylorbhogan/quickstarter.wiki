@@ -32,10 +32,10 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| name | varchar | not null |
-| categoryId | integer | not null |
+| name | name(50) | |
+| category_id | integer | |
 
-* `categoryId` references `categories` table
+* `category_id` references `categories` table
 
 ## `rewards`
 | column name | data type | details |
