@@ -93,9 +93,9 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| username | varchar | not null |
-| email | varchar | not null |
-| hashedPassword | varchar (?? binary ??) | not null |
+| username | string | not null |
+| email | string | not null |
+| hashedPassword | string | not null |
 | firstName | varchar | not null |
 | lastName | varchar | not null |
 | biography | varchar | not null |
