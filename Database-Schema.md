@@ -12,11 +12,12 @@
 | campaign_duration | integer | |
 | category_id | integer | not null |
 | sub_category_id | integer | |
-| createdAt | datetime | not null |
-| updatedAt | datetime | not null |
+| country_id | integer | not null |
+| created_at | datetime | not null |
 
-* `categoryId` references `categories` table
-* `subCategoryId` references `subCategories` table
+* `category_id` references `categories` table
+* `sub_category_id` references `sub_categories` table
+* `country_id` references `countries` table
 
 ## `categories`
 | column name | data type | details |
