@@ -32,10 +32,26 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| name | name(50) | |
+| name | string(50) | |
 | category_id | integer | |
 
 * `category_id` references `categories` table
+
+## `countries`
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| name | string(100) | not null |
+
+## `countriesToProjectsAndOrRewards`
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| countryId (?? diagram says tagId ??) | integer | not null |
+| rewardId | integer | not null |
+
+* `countryId` references `countries` table
+* `rewardId` references `rewards` table
 
 ## `rewards`
 | column name | data type | details |
@@ -51,21 +67,9 @@
 
 * `projectId` references `projects` table
 
-## `countries`
-| column name | data type | details |
-| --- | --- | --- |
-| id | integer | not null, primary key |
-| name | varchar | not null |
 
-## `countriesToProjectsAndOrRewards`
-| column name | data type | details |
-| --- | --- | --- |
-| id | integer | not null, primary key |
-| countryId (?? diagram says tagId ??) | integer | not null |
-| rewardId | integer | not null |
 
-* `countryId` references `countries` table
-* `rewardId` references `rewards` table
+
 
 ## `backings`
 | column name | data type | details |
