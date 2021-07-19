@@ -46,12 +46,11 @@
 ## `countries_to_rewards`
 | column name | data type | details |
 | --- | --- | --- |
-| id | integer | not null, primary key |
-| countryId (?? diagram says tagId ??) | integer | not null |
-| rewardId | integer | not null |
+| country_id | integer | |
+| reward_id | integer | |
 
-* `countryId` references `countries` table
-* `rewardId` references `rewards` table
+* `country_id` references `countries` table
+* `reward_id` references `rewards` table
 
 ## `websites`
 | column name | data type | details |
@@ -70,11 +69,10 @@
 | price | integer | not null |
 | description | string(1000) | not null |
 | estimated_delivery | date | not null |
-| quantity | integer | not null |
-| shipsTo | varchar | not null |
-| projectId | integer | not null |
+| quantity | integer | |
+| project_id | integer | not null |
 
-* `projectId` references `projects` table
+* `project_id` references `projects` table
 
 ## `backings`
 | column name | data type | details |
