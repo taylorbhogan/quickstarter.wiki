@@ -28,7 +28,7 @@
 | id | integer | not null, primary key |
 | name | string(50) | |
 
-## `subCategories`
+## `sub_categories`
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
@@ -43,7 +43,7 @@
 | id | integer | not null, primary key |
 | name | string(100) | not null |
 
-## `countriesToProjectsAndOrRewards`
+## `countries_to_rewards`
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
@@ -66,19 +66,15 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| name | varchar | not null |
+| title | string(60) | not null |
 | price | integer | not null |
-| blurb | varchar | not null |
+| description | string(1000) | not null |
+| estimated_delivery | date | not null |
 | quantity | integer | not null |
-| delivDate | date | not null |
 | shipsTo | varchar | not null |
 | projectId | integer | not null |
 
 * `projectId` references `projects` table
-
-
-
-
 
 ## `backings`
 | column name | data type | details |
