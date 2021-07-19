@@ -81,13 +81,13 @@
 | --- | --- | --- |
 | id | integer | not null, primary key |
 | amount | integer | not null |
-| userId | integer | not null |
-| rewardId (?? diagram says rewardsId >>) | integer | not null |
-| projectId | integer | not null |
+| user_id | integer | not null |
+| reward_id | integer | |
+| project_id | integer | not null |
 
-* `userId` references `users` table
-* `rewardId` references `rewards` table
-* `projectId` references `projects` table
+* `user_id` references `users` table
+* `reward_id` references `rewards` table
+* `project_id` references `projects` table
 
 ## `users`
 | column name | data type | details |
