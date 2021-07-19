@@ -2,8 +2,8 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| name | varchar | not null |
-| blurb | varchar | not null |
+| title | varchar(255) | |
+| subtitle | varchar(255) | |
 | story | varchar | not null |
 | goal | integer | not null |
 | toGoal | integer | not null |
