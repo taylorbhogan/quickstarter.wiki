@@ -17,7 +17,7 @@
 | country_id | integer | not null |
 | created_at | datetime | not null |
 
-* `user` references `users` table
+* `user_id` references `users` table
 * `category_id` references `categories` table
 * `sub_category_id` references `sub_categories` table
 * `country_id` references `countries` table
@@ -26,7 +26,7 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| name | varchar | not null |
+| name | string(50) | |
 
 ## `subCategories`
 | column name | data type | details |
