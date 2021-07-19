@@ -70,6 +70,8 @@
 | description | string(1000) | not null |
 | estimated_delivery | date | not null |
 | quantity | integer | |
+| start_date | datetime | |
+| end_date | datetime | |
 | project_id | integer | not null |
 
 * `project_id` references `projects` table
